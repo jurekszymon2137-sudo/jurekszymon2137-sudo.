@@ -46,6 +46,8 @@ Zastąp ten akapit własnym tekstem.
   flowchart TD
   A[Start] --> B["Wpisz liczbę"]
   B --> C{czy liczba = pozycja}
+  C --> |TAK| D["Zwróć pozycje i"]
+  C --> |NIE| E["Sprawdź i+1"]
 ```
 - Pola „uzupełnij” powinny znaczyć: …
 - Wyszukiwanie binarne różni się tym, że: …
