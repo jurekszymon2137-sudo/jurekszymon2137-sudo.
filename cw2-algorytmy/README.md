@@ -45,6 +45,7 @@ Zastąp ten akapit własnym tekstem.
 ```mermaid
   flowchart TD
   A[Start] --> B["Wpisz liczbę"]
+  B --> C{czy liczba = pozycja}
 ```
 - Pola „uzupełnij” powinny znaczyć: …
 - Wyszukiwanie binarne różni się tym, że: …
