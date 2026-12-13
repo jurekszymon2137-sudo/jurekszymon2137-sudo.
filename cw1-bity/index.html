@@ -28,6 +28,15 @@
         <p id="pojedynczy" aria-live="polite"></p>
       </form>
 
+            <form id="formularz-bitow" class="panel">
+        <label for="zapis-bitowy">Zapis binarny</label>
+        <input id="zapis-bitowy" name="zapis-bitowy" type="text" inputmode="numeric" pattern="[01]+" placeholder="np. 1101" autocomplete="off" required>
+        <div class="actions">
+          <button type="submit">Przelicz bity na liczbę</button>
+        </div>
+        <p id="wynik-bitow" aria-live="polite"></p>
+      </form>
+      
       <h2>Klucz przykładów</h2>
       <div id="klucz"></div>
 
@@ -57,6 +66,17 @@
       return liczba.toString(16).toUpperCase();
     }
 
+        // Zwróć dziesiętną liczbę jako tekst, nie jako wartość typu Number.
+    function zBitowNaLiczbe(bity) {
+      if (typeof bity !== "string" || !/^[01]+$/.test(bity)) {
+        throw new Error("Wpisz zapis złożony wyłącznie ze znaków 0 i 1.");
+      }
+      var liczba = Number.parseInt(bity, 2);
+      if (!Number.isSafeInteger(liczba)) {
+        throw new Error("Zapis jest za duży na bezpieczne liczenie w przeglądarce.");
+      }
+      return String(liczba);
+    }
     // POZIOM 2. Dopisz własne wiersze. Oczekiwany wynik policz najpierw ręcznie.
     // Przykład linii: { liczba: 16, bity: "10000", hex: "10" },
     var mojeTesty = [
@@ -211,7 +231,18 @@
         miejsce.textContent = "Funkcja przerwała działanie: " + blad.message;
       }
     });
-
+    
+    document.getElementById("formularz-bitow").addEventListener("submit", function (zdarzenie) {
+      zdarzenie.preventDefault();
+      var miejsce = document.getElementById("wynik-bitow");
+      try {
+        miejsce.textContent = "Liczba dziesiętna: \"" +
+          zBitowNaLiczbe(document.getElementById("zapis-bitowy").value) + "\".";
+      } catch (blad) {
+        miejsce.textContent = blad.message;
+      }
+    });
+    
     document.getElementById("sprawdz").addEventListener("click", function () {
       var miejsce = document.getElementById("wyniki");
       miejsce.textContent = "";
