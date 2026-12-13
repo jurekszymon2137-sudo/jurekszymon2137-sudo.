@@ -44,10 +44,10 @@ Zastąp ten akapit własnym tekstem.
 - Wyszukiwanie liniowe idzie tak:
 ```mermaid
   flowchart TD
-  A[Start] --> B["Wpisz liczbę"]
+  A[Start] --> B["ustaw i = 0 oraz kroki = 0"]
   B --> C{czy liczba = pozycja}
-  C --> |TAK| D["Zwróć pozycje i"]
-  C --> |NIE| E["Sprawdź i+1"]
+  C --> |TAK| D["Zwróć pozycje i = 1 oraz kroki = 1"]
+  C --> |NIE| E["Sprawdź i+1, wykonaj kroki = kroki+1"]
 ```
 - Pola „uzupełnij” powinny znaczyć: …
 - Wyszukiwanie binarne różni się tym, że: …
