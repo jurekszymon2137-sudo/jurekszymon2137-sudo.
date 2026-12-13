@@ -8,14 +8,8 @@ Data w postaci `RRRR-MM-DD`. W kolumnie „wynik” wpisz `OK` albo `błąd`.
 
 | Data | Ćwiczenie | Narzędzie | Czego zapytałem (prompt) | Skrót odpowiedzi | Jak sprawdziłem | Wynik |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026-01-01 | 1 | Github AI | "podaj treść funkcji "POZIOM 0", "naBity", "naHex" przy założeniu że kod ma być w JavaScript, działać w przeglądarce i zwracać tekst w cudzysłowie, na przykład "1101", a nie liczbę.| "function naBity(liczba) {
-  return liczba.toString(2);
-}
-
-function naHex(liczba) {
-  return liczba.toString(16).toUpperCase();
-} |
-| | | | | | | |
+| 2026-01-01 | 1 | Github AI | "podaj treść funkcji "POZIOM 0", "naBity", "naHex" przy założeniu że kod ma być w JavaScript, działać w przeglądarce i zwracać tekst w cudzysłowie, na przykład "1101", a nie liczbę.| "return liczba.toString(2); return liczba.toString(16).toUpperCase()" | wklejając kod na żywca następnie sprawdzając działanie w github pages | wynik pozytywny - strona działa bez zarzutów|
+ 
 
 
 ## Czego tu nie wpisuj
