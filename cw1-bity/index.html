@@ -57,25 +57,9 @@
       return liczba.toString(16).toUpperCase();
     }
 
-    // nowy shit
- 
-    //koniec nowego shitu 
-
     // POZIOM 2. Dopisz własne wiersze. Oczekiwany wynik policz najpierw ręcznie.
     // Przykład linii: { liczba: 16, bity: "10000", hex: "10" },
     var mojeTesty = [
-       function zBitowNaLiczbe(bity) {
-  if (typeof bity !== "string" || !/^[01]+$/.test(bity)) {
-    throw new Error("Wpisz zapis złożony wyłącznie ze znaków 0 i 1.");
-  }
-
-  var liczba = Number.parseInt(bity, 2);
-  if (!Number.isSafeInteger(liczba)) {
-    throw new Error("Zapis jest za duży na bezpieczne liczenie w przeglądarce.");
-  }
-
-  return String(liczba);
-}
     ];
 
     /* ========== PRZYRZĄD — poniżej nie musisz nic zmieniać na poziomie 0 ========== */
