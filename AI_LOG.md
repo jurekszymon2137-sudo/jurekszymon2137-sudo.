@@ -8,8 +8,10 @@ Data w postaci `RRRR-MM-DD`. W kolumnie „wynik” wpisz `OK` albo `błąd`.
 
 | Data | Ćwiczenie | Narzędzie | Czego zapytałem (prompt) | Skrót odpowiedzi | Jak sprawdziłem | Wynik |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026-01-01 | 1 | (przykład — usuń ten wiersz) | Zamień liczbę 13 na zapis dwójkowy, samymi znakami 0 i 1 | 1101 | Policzyłem ręcznie: 13 = 8 + 4 + 1, czyli 1101 | OK |
+| 2026-01-01 | 1 | Github AI | "podaj treść funkcji "POZIOM 0", "naBity", "naHex" przy założeniu że kod ma być w JavaScript, działać w przeglądarce i zwracać tekst w cudzysłowie, na przykład "1101", a nie liczbę.| OK |
+ czyli 1101 | OK |
 | | | | | | | |
+
 
 ## Czego tu nie wpisuj
 
