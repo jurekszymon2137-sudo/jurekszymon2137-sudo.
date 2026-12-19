@@ -60,9 +60,9 @@ Wyszukiwanie binarne patrzy na środek pozostałego fragmentu listy. Gdy szukana
 ### Pomiary (poziom 1)
 
 | Szukana wartość | Jest na liście? | Kroki liniowo | Kroki binarnie |
-| --- | --- | --- | --- |
-| | | | |
-| | | | |
+| 1 | nie | 16 kroków każda liczba po kolei | 4 kroki |
+| 49 | nie | 16 kroków każda liczba po kolei | 5 kroków |
+| 25 | nie | 16 kroków każda liczba po kolei | 4 kroki |
 
 Zdanie o różnicy:
 
