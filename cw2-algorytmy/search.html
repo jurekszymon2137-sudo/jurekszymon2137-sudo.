@@ -104,9 +104,6 @@
         if (wartosc < cel) {
           slad.push({ miejsce: srodek + 1, wartosc: wartosc, werdykt: "za mała — zostawiam prawą część" });
           lewy = srodek;
-        } if (wartosc !== Lista) {
-          slad.push({ miejsce: srodek + 1, wartosc: wartosc, werdykt: "równe — koniec" });
-          return { znaleziono: false, miejsce: srodek +1, wartosc: wartosc, werdykt: "szukana liczba nie istnieje" };
         } else {
           slad.push({ miejsce: srodek + 1, wartosc: wartosc, werdykt: "za duża — zostawiam lewą część" });
           prawy = srodek - 1;
