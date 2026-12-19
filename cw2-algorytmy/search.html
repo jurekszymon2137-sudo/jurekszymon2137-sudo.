@@ -94,6 +94,7 @@
       while (lewy <= prawy) {
         if (slad.length >= LIMIT_KROKOW) {
           return { znaleziono: false, miejsce: null, kroki: slad.length, slad: slad, przerwane: true };
+          break;
         }
         var srodek = Math.floor((lewy + prawy) / 2);
         var wartosc = tablica[srodek];
