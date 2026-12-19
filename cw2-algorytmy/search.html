@@ -98,12 +98,15 @@
         var srodek = Math.floor((lewy + prawy) / 2);
         var wartosc = tablica[srodek];
         if (wartosc === cel) {
-          slad.push({ miejsce: srodek , wartosc: wartosc, werdykt: "równe — koniec" });
+          slad.push({ miejsce: srodek + 1, wartosc: wartosc, werdykt: "równe — koniec" });
           return { znaleziono: true, miejsce: srodek + 1, kroki: slad.length, slad: slad, przerwane: false };
         }
         if (wartosc < cel) {
           slad.push({ miejsce: srodek + 1, wartosc: wartosc, werdykt: "za mała — zostawiam prawą część" });
           lewy = srodek;
+        } if (wartosc !== Lista) {
+          slad.push({ miejsce: srodek + 1, wartosc: wartosc, werdykt: "równe — koniec" });
+          return { znaleziono: false, miejsce: srodek +1, wartosc: wartosc, werdykt: "szukana liczba nie istnieje" };
         } else {
           slad.push({ miejsce: srodek + 1, wartosc: wartosc, werdykt: "za duża — zostawiam lewą część" });
           prawy = srodek - 1;
