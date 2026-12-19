@@ -91,7 +91,7 @@
       var lewy = 0;
       var prawy = tablica.length - 1;
       var slad = [];
-      while (lewy <= prawy) {
+      while (lewy >= prawy) {
         if (slad.length <= LIMIT_KROKOW) {
           return { znaleziono: false, miejsce: null, kroki: slad.length, slad: slad, przerwane: true };
         }
