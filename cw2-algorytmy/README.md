@@ -41,10 +41,10 @@ flowchart TD
 
 Zastąp ten akapit własnym tekstem.
 
-- Wyszukiwanie liniowe idzie tak:
-- Pola „uzupełnij” powinny znaczyć: …
-- Wyszukiwanie binarne różni się tym, że: …
-- Wyszukiwanie binarne działa na posortowanej liście, bo: …
+- Wyszukiwanie liniowe idzie tak: Wyszukiwanie będzie brało pod uwagę każdą liczbę od początku do końca zbioru, przydatny sposób w mniejszych zbiorach.
+- Pola „uzupełnij” powinny znaczyć: przy braku liczby program daje informacje zwrotną.
+- Wyszukiwanie binarne różni się tym, że: zaczyna od środkowego wyrazu i następnie sprawdza czy szukana liczba jest większa czy mniejsza, w ten sposób zawężając liczbę możliwych pozycji. Lepszy sposób w dużych zbiorach
+- Wyszukiwanie binarne działa na posortowanej liście, bo: pozycje odniesienia działają niczym punkty na mapie, pozwalając algorytmowi na efektywne sortowanie liczb.
 
 Wyszukiwanie binarne patrzy na środek pozostałego fragmentu listy. Gdy szukana liczba jest mniejsza od środkowego elementu, zostaje lewa część. Gdy jest większa — prawa. Za każdym razem odrzucasz około połowy tego, co jeszcze zostało. Na nieposortowanej liście ten wniosek o lewej i prawej części byłby fałszywy.
 
