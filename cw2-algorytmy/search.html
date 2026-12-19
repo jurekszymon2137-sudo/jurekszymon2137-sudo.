@@ -98,7 +98,7 @@
         var srodek = Math.floor((lewy + prawy) / 2);
         var wartosc = tablica[srodek];
         if (wartosc === cel) {
-          slad.push({ miejsce: srodek + 1, wartosc: wartosc, werdykt: "równe — koniec" });
+          slad.push({ miejsce: srodek , wartosc: wartosc, werdykt: "równe — koniec" });
           return { znaleziono: true, miejsce: srodek + 1, kroki: slad.length, slad: slad, przerwane: false };
         }
         if (wartosc < cel) {
